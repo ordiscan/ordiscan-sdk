@@ -24,7 +24,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/ordiscan/ordiscan-sdk"
+    "url": "git+https://github.com/ordiscan/ordiscan-sdk.git"
   },
   "bugs": {
     "url": "https://github.com/ordiscan/ordiscan-sdk/issues"
